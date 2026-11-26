@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+# Trained artefacts are rebuilt with `python -m src.train`
+models/*.joblib
+models/*.json
+!models/.gitkeep
